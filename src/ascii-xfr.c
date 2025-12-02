@@ -17,9 +17,9 @@
 #include <string.h>
 #include <time.h>
 #include <unistd.h>
+#include <getopt.h>
 #include <sys/time.h>
 #include <sys/types.h>
-#include <getopt.h>
 
 #ifdef HAVE_TERMIOS_H
 #include <termios.h>
@@ -244,6 +244,8 @@ Usage: ascii-xfr -s|-r [-dvn] [-l linedelay] [-c character delay] filename\n\
        Delays are in milliseconds.\n"));
   exit(1);
 }
+
+extern int getopt(int nargc, char * const *nargv, const char *options);
 
 int main(int argc, char **argv)
 {
